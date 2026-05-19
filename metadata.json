@@ -1,0 +1,6 @@
+{
+  "name": "Escape Contábil",
+  "description": "Contabilidade digital especializada em negócios digitais e empreendedores que buscam fugir da burocracia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
